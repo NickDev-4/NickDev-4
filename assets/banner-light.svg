@@ -63,9 +63,9 @@
   <text x="44" y="120" class="sans" fill="#57606a" font-size="15" font-weight="400">Full-Stack · TypeScript, React, Java e Rust</text>
 
   <!-- Status Pill -->
-  <rect x="44" y="138" width="246" height="28" rx="14" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+  <rect x="44" y="138" width="290" height="28" rx="14" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
   <circle cx="61" cy="152" r="4" fill="#1a7f37"/>
-  <text x="73" y="156" class="sans" fill="#24292f" font-size="11.5" font-weight="600">aberto a estágio, vaga jr e freelas</text>
+  <text x="73" y="156" class="sans" fill="#24292f" font-size="11.5" font-weight="600">Aberto a estágio, vaga júnior e freelances</text>
 
   <!-- Right Minimal Browser/Terminal Window -->
   <g transform="translate(550, 34)">
