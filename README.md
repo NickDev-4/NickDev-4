@@ -1,7 +1,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg">
-  <img alt="Nickolas Freire — Desenvolvedor Full-Stack" src="./assets/banner-dark.svg" width="100%">
+  <img alt="Nickolas Freire — Desenvolvedor de Software" src="./assets/banner-dark.svg" width="100%">
 </picture>
 
 <p align="center">
@@ -18,7 +18,7 @@
   </a>
 </p>
 
-Estudante de Sistemas para Internet na FATEC Rubens Lara e técnico em Desenvolvimento de Sistemas pela ETEC Dra. Ruth Cardoso. Construo aplicações web e mobile com TypeScript, React, Java (Spring Boot) e Rust/Tauri, buscando minha primeira vaga como dev e disponível para freelas.
+Formado em Técnico em Desenvolvimento de Sistemas pela ETEC Dra. Ruth Cardoso e estudante de Sistemas para Internet na FATEC Rubens Lara. Desenvolvo projetos web e mobile com TypeScript, JavaScript, React, Tailwind CSS, Java (Spring Boot), C#, C++, Python, Rust/Tauri, MongoDB, SQLite e Docker, buscando minha primeira vaga como dev e disponível para freelas.
 
 ### Projetos
 
@@ -27,24 +27,40 @@ Estudante de Sistemas para Internet na FATEC Rubens Lara e técnico em Desenvolv
     <td width="50%" valign="top">
       <a href="https://github.com/NickDev-4/saneamento-santos"><strong>saneamento-santos</strong></a><br>
       Registro e acompanhamento de ocorrências de saneamento em Santos (cidadão, Sabesp e prefeitura).<br><br>
-      <sub><code>React</code> <code>TypeScript</code> <code>Spring Boot</code> <code>MongoDB</code> <code>Docker</code></sub>
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react%2Cts%2Cvite%2Cjava%2Cspring%2Cmongodb%2Cdocker&theme=dark">
+        <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=react%2Cts%2Cvite%2Cjava%2Cspring%2Cmongodb%2Cdocker&theme=light">
+        <img alt="React, TypeScript, Vite, Java, Spring Boot, MongoDB, Docker" src="https://skillicons.dev/icons?i=react,ts,vite,java,spring,mongodb,docker&theme=dark" height="26"/>
+      </picture>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/NickDev-4/Nabarbearia"><strong>Nabarbearia</strong></a><br>
       Agendamento e gestão para barbearia com site público, painéis internos e app Android.<br><br>
-      <sub><code>React</code> <code>Tailwind</code> <code>Rust</code> <code>SQLite</code> <code>Tauri</code></sub>
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react%2Cts%2Ctailwind%2Crust%2Csqlite%2Ctauri&theme=dark">
+        <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=react%2Cts%2Ctailwind%2Crust%2Csqlite%2Ctauri&theme=light">
+        <img alt="React, TypeScript, Tailwind CSS, Rust, SQLite, Tauri" src="https://skillicons.dev/icons?i=react,ts,tailwind,rust,sqlite,tauri&theme=dark" height="26"/>
+      </picture>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/Leandro-Santana013/concurse.io"><strong>concurse.io</strong></a><br>
       Projeto colaborativo em Python voltado para a área de concursos.<br><br>
-      <sub><code>Python</code></sub>
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py&theme=dark">
+        <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py&theme=light">
+        <img alt="Python" src="https://skillicons.dev/icons?i=py&theme=dark" height="26"/>
+      </picture>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/NickDev-4/fatec-estudos"><strong>fatec-estudos</strong></a><br>
       Repositório organizado com exercícios da FATEC (C#, Estruturas de Dados em C++ e web).<br><br>
-      <sub><code>C#</code> <code>C++</code> <code>HTML/CSS</code> <code>JavaScript</code></sub>
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=cs%2Ccpp%2Chtml%2Ccss%2Cjs&theme=dark">
+        <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=cs%2Ccpp%2Chtml%2Ccss%2Cjs&theme=light">
+        <img alt="C#, C++, HTML, CSS, JavaScript" src="https://skillicons.dev/icons?i=cs,cpp,html,css,js&theme=dark" height="26"/>
+      </picture>
     </td>
   </tr>
 </table>
@@ -53,9 +69,9 @@ Estudante de Sistemas para Internet na FATEC Rubens Lara e técnico em Desenvolv
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,react,vite,tailwind,java,spring,cs,py,rust,tauri,mongodb,sqlite,docker,git&theme=dark&perline=14">
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ts,react,vite,tailwind,java,spring,cs,py,rust,tauri,mongodb,sqlite,docker,git&theme=light&perline=14">
-    <img alt="Tech Stack" src="https://skillicons.dev/icons?i=ts,react,vite,tailwind,java,spring,cs,py,rust,tauri,mongodb,sqlite,docker,git&theme=dark&perline=14"/>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts%2Cjs%2Chtml%2Ccss%2Creact%2Cvite%2Ctailwind%2Cjava%2Cspring%2Ccs%2Ccpp%2Cpy%2Crust%2Ctauri%2Cmongodb%2Csqlite%2Cdocker%2Cgit%2Cgithubactions%2Cvercel&theme=dark&perline=10">
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ts%2Cjs%2Chtml%2Ccss%2Creact%2Cvite%2Ctailwind%2Cjava%2Cspring%2Ccs%2Ccpp%2Cpy%2Crust%2Ctauri%2Cmongodb%2Csqlite%2Cdocker%2Cgit%2Cgithubactions%2Cvercel&theme=light&perline=10">
+    <img alt="Tech Stack" src="https://skillicons.dev/icons?i=ts,js,html,css,react,vite,tailwind,java,spring,cs,cpp,py,rust,tauri,mongodb,sqlite,docker,git,githubactions,vercel&theme=dark&perline=10"/>
   </picture>
 </p>
 
