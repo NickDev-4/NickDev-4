@@ -1,6 +1,6 @@
 # Olá, eu sou o Nickolas Freire 👋
 
-Estudante de **Sistemas para Internet** na **FATEC Baixada Santista (Rubens Lara)** e **Técnico em Desenvolvimento de Sistemas** pela **ETEC Dra. Ruth Cardoso**, morando em **Santos/SP**.
+Estudante de **Sistemas para Internet** na **FATEC Baixada Santista (Rubens Lara)** e formado em **Técnico em Desenvolvimento de Sistemas** pela **ETEC Dra. Ruth Cardoso**, morando em **Santos/SP**.
 
 Busco minha **primeira oportunidade na área de programação** (estágio ou desenvolvimento júnior) e também estou aberto a **projetos freelancer** para web e aplicativos.
 
