@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 190" width="100%" role="img" aria-label="Nickolas Freire - Desenvolvedor Full-Stack">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="60%" stop-color="#f8fafc"/>
+      <stop offset="100%" stop-color="#f1f5f9"/>
+    </linearGradient>
+    <radialGradient id="glow-blue" cx="15%" cy="20%" r="55%">
+      <stop offset="0%" stop-color="#0969da" stop-opacity="0.09"/>
+      <stop offset="100%" stop-color="#0969da" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow-green" cx="88%" cy="85%" r="45%">
+      <stop offset="0%" stop-color="#1a7f37" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#1a7f37" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#d0d7de" stroke-width="0.6" stroke-opacity="0.55"/>
+    </pattern>
+    <clipPath id="clip">
+      <rect width="840" height="190" rx="14"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#clip)">
+    <rect width="840" height="190" fill="url(#bg)"/>
+    <rect width="840" height="190" fill="url(#grid)"/>
+    <rect width="840" height="190" fill="url(#glow-blue)"/>
+    <rect width="840" height="190" fill="url(#glow-green)"/>
+  </g>
+  <rect x="0.5" y="0.5" width="839" height="189" rx="14" fill="none" stroke="#d0d7de" stroke-width="1"/>
+
+  <!-- Left Content -->
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+    <text x="44" y="50" fill="#656d76" font-size="11" font-weight="600" letter-spacing="1.6" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">SANTOS, SP // FATEC RUBENS LARA</text>
+    <text x="44" y="92" fill="#1f2328" font-size="34" font-weight="700" letter-spacing="-0.8">Nickolas Freire</text>
+    <text x="44" y="120" fill="#57606a" font-size="15" font-weight="400">Desenvolvedor Full-Stack · TypeScript, React, Java e Rust</text>
+
+    <!-- Status Pill -->
+    <rect x="44" y="138" width="248" height="26" rx="13" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+    <circle cx="60" cy="151" r="4" fill="#1a7f37"/>
+    <text x="72" y="155" fill="#24292f" font-size="11.5" font-weight="500">aberto a estágio, vaga jr e freelas</text>
+  </g>
+
+  <!-- Right Minimal Terminal Card -->
+  <g transform="translate(554, 34)">
+    <rect width="242" height="122" rx="10" fill="#ffffff" fill-opacity="0.92" stroke="#d0d7de" stroke-width="1"/>
+    <circle cx="16" cy="16" r="3.5" fill="#d0d7de"/>
+    <circle cx="28" cy="16" r="3.5" fill="#d0d7de"/>
+    <circle cx="40" cy="16" r="3.5" fill="#d0d7de"/>
+    <line x1="0" y1="30" x2="242" y2="30" stroke="#eaeef2" stroke-width="1"/>
+
+    <g font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5">
+      <text x="16" y="52" fill="#0969da">$</text>
+      <text x="28" y="52" fill="#1f2328">cat stack.txt</text>
+      <text x="16" y="71" fill="#57606a">web · mobile · back-end</text>
+
+      <text x="16" y="95" fill="#0969da">$</text>
+      <text x="28" y="95" fill="#1f2328">echo $GOAL</text>
+      <text x="16" y="112" fill="#1a7f37">construir software real</text>
+    </g>
+  </g>
+</svg>

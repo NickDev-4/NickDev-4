@@ -1,41 +1,66 @@
-### Nickolas Freire
-<sub>Santos, SP · Sistemas para Internet (FATEC Rubens Lara)</sub>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg">
+  <img alt="Nickolas Freire — Desenvolvedor Full-Stack" src="./assets/banner-dark.svg" width="100%">
+</picture>
 
-<br>
+<p align="center">
+  <a href="https://www.linkedin.com/in/nickolas-freire">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" height="28"/>
+  </a>
+  &nbsp;
+  <a href="mailto:nickolasfreire.santos@gmail.com">
+    <img src="https://img.shields.io/badge/Email-24292F?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" height="28"/>
+  </a>
+</p>
 
-Desenvolvo aplicações web e mobile, principalmente com TypeScript, React e Java (Spring Boot), mas também já coloquei a mão em Rust/Tauri, Python e C#. Formado como técnico em Desenvolvimento de Sistemas pela ETEC Dra. Ruth Cardoso, hoje estou procurando minha primeira oportunidade como dev (estágio ou júnior) e disponível para projetos freelancer.
+Estudante de Sistemas para Internet na FATEC Rubens Lara e técnico em Desenvolvimento de Sistemas pela ETEC Dra. Ruth Cardoso. Construo aplicações web e mobile com TypeScript, React, Java (Spring Boot) e Rust/Tauri, buscando minha primeira vaga como dev e disponível para freelas.
 
-#### Projetos em destaque
+### Projetos
 
-[**saneamento-santos**](https://github.com/NickDev-4/saneamento-santos)  
-Sistema para registro e acompanhamento de ocorrências de saneamento em Santos, com áreas separadas para cidadãos, Sabesp e prefeitura.  
-<sub>`React` `TypeScript` `Java` `Spring Boot` `MongoDB` `Docker`</sub>
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/NickDev-4/saneamento-santos"><strong>saneamento-santos</strong></a><br>
+      Registro e acompanhamento de ocorrências de saneamento em Santos (cidadão, Sabesp e prefeitura).<br><br>
+      <sub><code>React</code> <code>TypeScript</code> <code>Spring Boot</code> <code>MongoDB</code> <code>Docker</code></sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/NickDev-4/Nabarbearia"><strong>Nabarbearia</strong></a><br>
+      Agendamento e gestão para barbearia com site público, painéis internos e app Android.<br><br>
+      <sub><code>React</code> <code>Tailwind</code> <code>Rust</code> <code>SQLite</code> <code>Tauri</code></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Leandro-Santana013/concurse.io"><strong>concurse.io</strong></a><br>
+      Projeto colaborativo em Python voltado para a área de concursos.<br><br>
+      <sub><code>Python</code></sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/NickDev-4/fatec-estudos"><strong>fatec-estudos</strong></a><br>
+      Repositório organizado com exercícios da FATEC (C#, Estruturas de Dados em C++ e web).<br><br>
+      <sub><code>C#</code> <code>C++</code> <code>HTML/CSS</code> <code>JavaScript</code></sub>
+    </td>
+  </tr>
+</table>
 
-[**Nabarbearia**](https://github.com/NickDev-4/Nabarbearia)  
-Agendamento e gestão para barbearia, com site público, áreas para cliente, barbeiro e dono, além de versão Android.  
-<sub>`React` `TypeScript` `Tailwind CSS` `Rust (Axum)` `SQLite` `Tauri`</sub>
+### Stack
 
-[**concurse.io**](https://github.com/Leandro-Santana013/concurse.io)  
-Projeto colaborativo em Python voltado para a área de concursos.  
-<sub>`Python`</sub>
-
-#### Stack
-
-<kbd>TypeScript</kbd> <kbd>JavaScript</kbd> <kbd>React</kbd> <kbd>Vite</kbd> <kbd>Tailwind CSS</kbd>  
-<kbd>Java</kbd> <kbd>Spring Boot</kbd> <kbd>C#</kbd> <kbd>Python</kbd> <kbd>Rust</kbd> <kbd>Tauri</kbd>  
-<kbd>MongoDB</kbd> <kbd>SQLite</kbd> <kbd>Docker</kbd> <kbd>GitHub Actions</kbd>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,react,vite,tailwind,java,spring,cs,py,rust,tauri,mongodb,sqlite,docker,git&theme=dark&perline=14">
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ts,react,vite,tailwind,java,spring,cs,py,rust,tauri,mongodb,sqlite,docker,git&theme=light&perline=14">
+    <img alt="Tech Stack" src="https://skillicons.dev/icons?i=ts,react,vite,tailwind,java,spring,cs,py,rust,tauri,mongodb,sqlite,docker,git&theme=dark&perline=14"/>
+  </picture>
+</p>
 
 <details>
-<summary>Formação, idiomas e estudos</summary>
+<summary>Formação e idiomas</summary>
 <br>
 
 - **FATEC Baixada Santista (Rubens Lara)**: Tecnólogo em Sistemas para Internet (2025 - 2027)
 - **ETEC Dra. Ruth Cardoso**: Técnico em Desenvolvimento de Sistemas (2023 - 2024)
 - **Idiomas**: Português (nativo), Inglês (intermediário), Espanhol (básico)
-- **Atividades da faculdade**: exercícios de C#, Estruturas de Dados em C++ e web reunidos em [fatec-estudos](https://github.com/NickDev-4/fatec-estudos)
 
 </details>
-
-<br>
-
-[LinkedIn](https://www.linkedin.com/in/nickolas-freire) · [nickolasfreire.santos@gmail.com](mailto:nickolasfreire.santos@gmail.com)
