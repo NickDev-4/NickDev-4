@@ -6,11 +6,15 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/nickolas-freire">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" height="28"/>
+    <img src="./assets/btn-linkedin.svg" alt="LinkedIn" height="34"/>
   </a>
   &nbsp;
   <a href="mailto:nickolasfreire.santos@gmail.com">
-    <img src="https://img.shields.io/badge/Email-24292F?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" height="28"/>
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/btn-email-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="./assets/btn-email-light.svg">
+      <img src="./assets/btn-email-dark.svg" alt="E-mail" height="34"/>
+    </picture>
   </a>
 </p>
 
