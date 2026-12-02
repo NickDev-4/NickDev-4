@@ -5,17 +5,9 @@
 </picture>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/nickolas-freire">
-    <img src="./assets/btn-linkedin.svg" alt="LinkedIn" height="34"/>
-  </a>
+  <a href="https://www.linkedin.com/in/nickolas-freire"><img src="./assets/btn-linkedin.svg" alt="LinkedIn" height="34"/></a>
   &nbsp;
-  <a href="mailto:nickolasfreire.santos@gmail.com">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/btn-email-dark.svg">
-      <source media="(prefers-color-scheme: light)" srcset="./assets/btn-email-light.svg">
-      <img src="./assets/btn-email-dark.svg" alt="E-mail" height="34"/>
-    </picture>
-  </a>
+  <a href="mailto:nickolasfreire.santos@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-email-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/btn-email-light.svg"><img src="./assets/btn-email-dark.svg" alt="E-mail" height="34"/></picture></a>
 </p>
 
 Formado em Técnico em Desenvolvimento de Sistemas pela ETEC Dra. Ruth Cardoso e estudante de Sistemas para Internet na FATEC Rubens Lara. Desenvolvo projetos web e mobile com TypeScript, JavaScript, React, Tailwind CSS, Java (Spring Boot), C#, C++, Python, Rust/Tauri, MongoDB, SQLite e Docker, buscando minha primeira vaga como dev e disponível para freelas.
