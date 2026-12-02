@@ -1,40 +1,41 @@
-# Olá, eu sou o Nickolas Freire 👋
+### Nickolas Freire
+<sub>Santos, SP · Sistemas para Internet (FATEC Rubens Lara)</sub>
 
-Estudante de **Sistemas para Internet** na **FATEC Baixada Santista (Rubens Lara)** e formado em **Técnico em Desenvolvimento de Sistemas** pela **ETEC Dra. Ruth Cardoso**, morando em **Santos/SP**.
+<br>
 
-Busco minha **primeira oportunidade na área de programação** (estágio ou desenvolvimento júnior) e também estou aberto a **projetos freelancer** para web e aplicativos.
+Desenvolvo aplicações web e mobile, principalmente com TypeScript, React e Java (Spring Boot), mas também já coloquei a mão em Rust/Tauri, Python e C#. Formado como técnico em Desenvolvimento de Sistemas pela ETEC Dra. Ruth Cardoso, hoje estou procurando minha primeira oportunidade como dev (estágio ou júnior) e disponível para projetos freelancer.
 
----
+#### Projetos em destaque
 
-## 🛠️ Tecnologias & Ferramentas
+[**saneamento-santos**](https://github.com/NickDev-4/saneamento-santos)  
+Sistema para registro e acompanhamento de ocorrências de saneamento em Santos, com áreas separadas para cidadãos, Sabesp e prefeitura.  
+<sub>`React` `TypeScript` `Java` `Spring Boot` `MongoDB` `Docker`</sub>
 
-- **Front-end:** TypeScript, JavaScript, React, Vite, Tailwind CSS, HTML5, CSS3
-- **Back-end:** Java (Spring Boot), C#, Python, Rust (Axum)
-- **Banco de Dados:** MongoDB, SQLite
-- **Mobile & Desktop:** Tauri (Android)
-- **DevOps & Qualidade:** Git, GitHub Actions (CI), Docker, Docker Compose, Testes Unitários e E2E
+[**Nabarbearia**](https://github.com/NickDev-4/Nabarbearia)  
+Agendamento e gestão para barbearia, com site público, áreas para cliente, barbeiro e dono, além de versão Android.  
+<sub>`React` `TypeScript` `Tailwind CSS` `Rust (Axum)` `SQLite` `Tauri`</sub>
 
----
+[**concurse.io**](https://github.com/Leandro-Santana013/concurse.io)  
+Projeto colaborativo em Python voltado para a área de concursos.  
+<sub>`Python`</sub>
 
-## 🚀 Projetos em Destaque
+#### Stack
 
-| Projeto | Descrição | Stack Principal |
-| :--- | :--- | :--- |
-| [**Saneamento Santos**](https://github.com/NickDev-4/saneamento-santos) | Aplicação full-stack para registro e acompanhamento de ocorrências de saneamento em Santos/SP, com áreas para Cidadãos, Sabesp e Prefeitura. | React, TypeScript, Java, Spring Boot, MongoDB, Docker |
-| [**NA Barbearia**](https://github.com/NickDev-4/Nabarbearia) | Sistema completo de agendamento e gestão para barbearia (site público, área do cliente, barbeiro, painel do proprietário e app Android). | React, TypeScript, Tailwind CSS, Rust (Axum), SQLite, Tauri |
-| [**concurse.io**](https://github.com/Leandro-Santana013/concurse.io) | Projeto colaborativo em Python voltado para a área de concursos. | Python |
+<kbd>TypeScript</kbd> <kbd>JavaScript</kbd> <kbd>React</kbd> <kbd>Vite</kbd> <kbd>Tailwind CSS</kbd>  
+<kbd>Java</kbd> <kbd>Spring Boot</kbd> <kbd>C#</kbd> <kbd>Python</kbd> <kbd>Rust</kbd> <kbd>Tauri</kbd>  
+<kbd>MongoDB</kbd> <kbd>SQLite</kbd> <kbd>Docker</kbd> <kbd>GitHub Actions</kbd>
 
----
+<details>
+<summary>Formação, idiomas e estudos</summary>
+<br>
 
-## 🎓 Formação & Idiomas
+- **FATEC Baixada Santista (Rubens Lara)**: Tecnólogo em Sistemas para Internet (2025 - 2027)
+- **ETEC Dra. Ruth Cardoso**: Técnico em Desenvolvimento de Sistemas (2023 - 2024)
+- **Idiomas**: Português (nativo), Inglês (intermediário), Espanhol (básico)
+- **Atividades da faculdade**: exercícios de C#, Estruturas de Dados em C++ e web reunidos em [fatec-estudos](https://github.com/NickDev-4/fatec-estudos)
 
-- **Tecnólogo em Sistemas para Internet** — FATEC Baixada Santista - Rubens Lara *(2025 – 2027)*
-- **Técnico em Desenvolvimento de Sistemas** — ETEC Dra. Ruth Cardoso *(2023 – 2024)*
-- **Idiomas:** Português (Nativo) • Inglês (Intermediário) • Espanhol (Básico)
+</details>
 
----
+<br>
 
-## 📫 Contato
-
-- **LinkedIn:** [linkedin.com/in/nickolas-freire](https://www.linkedin.com/in/nickolas-freire)
-- **E-mail:** [nickolasfreire.santos@gmail.com](mailto:nickolasfreire.santos@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/nickolas-freire) · [nickolasfreire.santos@gmail.com](mailto:nickolasfreire.santos@gmail.com)
