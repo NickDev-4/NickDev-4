@@ -81,6 +81,6 @@
 
     <text x="16" y="96" class="mono" fill="#0969da" font-size="11.5">$</text>
     <text x="29" y="96" class="mono" fill="#1f2328" font-size="11.5">echo $GOAL</text>
-    <text x="16" y="114" class="mono" fill="#1a7f37" font-size="11">construir software real</text>
+    <text x="16" y="114" class="mono" fill="#1a7f37" font-size="11">aprender, construir e entregar</text>
   </g>
 </svg>
